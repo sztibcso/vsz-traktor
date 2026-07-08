@@ -30,9 +30,9 @@ const Header = () => {
   ];
 
   const contactInfo = {
-    phone: "+36 20 123 4567",
-    email: "info@traktor.hu",
-    address: "Budapest, Fő utca 1.",
+    phone: '+36 70 734 3374',
+    email: 'vertestraktor@gmail.com',
+    address: '2837. Vértesszőlős, Bánhidai utca',
   };
 
   const toggleMenu = () => setIsMenuOpen(!isMenuOpen);

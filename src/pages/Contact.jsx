@@ -3,9 +3,9 @@ import { FaPhone, FaEnvelope, FaMapMarkerAlt, FaClock } from "react-icons/fa";
 
 const Contact = () => {
   const contactInfo = {
-    phone: "+36 20 123 4567",
-    email: "info@vertesszolostratkor.hu",
-    address: "2837 Vértesszőlős, Arany János utca 4",
+    phone: '+36 70 734 3374',
+    email: 'vertestraktor@gmail.com',
+    address: '2837. Vértesszőlős, Bánhidai utca',
     coordinates: {
       lat: 47.4979, //csere
       lng: 19.0402, //csere

@@ -3,9 +3,9 @@ import { FaPhone, FaEnvelope, FaMapMarkerAlt, FaFacebookMessenger } from 'react-
 
 const Footer = () => {
   const contactInfo = {
-    phone: '+36 20 123 4567',
-    email: 'info@traktor.hu',
-    address: 'Budapest, Fő utca 1., 1011',
+    phone: '+36 70 734 3374',
+    email: 'vertestraktor@gmail.com',
+    address: '2837. Vértesszőlős, Bánhidai utca',
     messenger: 'https://m.me/traktoroldal',
     coordinates: {
       lat: 47.4979,
